@@ -1,0 +1,598 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		C74A183D2E7DD2D000BDA4AB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C74A181E2E7DD2CE00BDA4AB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C74A18252E7DD2CE00BDA4AB;
+			remoteInfo = MiraAI;
+		};
+		C74A18472E7DD2D000BDA4AB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C74A181E2E7DD2CE00BDA4AB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C74A18252E7DD2CE00BDA4AB;
+			remoteInfo = MiraAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C74A18262E7DD2CE00BDA4AB /* MiraAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MiraAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C74A183C2E7DD2D000BDA4AB /* MiraAITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MiraAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C74A18462E7DD2D000BDA4AB /* MiraAIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MiraAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C74A18632E7DD33E00BDA4AB /* Exceptions for "MiraAI" folder in "MiraAI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C74A18252E7DD2CE00BDA4AB /* MiraAI */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C74A18282E7DD2CE00BDA4AB /* MiraAI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C74A18632E7DD33E00BDA4AB /* Exceptions for "MiraAI" folder in "MiraAI" target */,
+			);
+			path = MiraAI;
+			sourceTree = "<group>";
+		};
+		C74A183F2E7DD2D000BDA4AB /* MiraAITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MiraAITests;
+			sourceTree = "<group>";
+		};
+		C74A18492E7DD2D000BDA4AB /* MiraAIUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MiraAIUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C74A18232E7DD2CE00BDA4AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C74A18392E7DD2D000BDA4AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C74A18432E7DD2D000BDA4AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C74A181D2E7DD2CE00BDA4AB = {
+			isa = PBXGroup;
+			children = (
+				C74A18282E7DD2CE00BDA4AB /* MiraAI */,
+				C74A183F2E7DD2D000BDA4AB /* MiraAITests */,
+				C74A18492E7DD2D000BDA4AB /* MiraAIUITests */,
+				C74A18272E7DD2CE00BDA4AB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C74A18272E7DD2CE00BDA4AB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C74A18262E7DD2CE00BDA4AB /* MiraAI.app */,
+				C74A183C2E7DD2D000BDA4AB /* MiraAITests.xctest */,
+				C74A18462E7DD2D000BDA4AB /* MiraAIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C74A18252E7DD2CE00BDA4AB /* MiraAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C74A184F2E7DD2D000BDA4AB /* Build configuration list for PBXNativeTarget "MiraAI" */;
+			buildPhases = (
+				C74A18222E7DD2CE00BDA4AB /* Sources */,
+				C74A18232E7DD2CE00BDA4AB /* Frameworks */,
+				C74A18242E7DD2CE00BDA4AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C74A18282E7DD2CE00BDA4AB /* MiraAI */,
+			);
+			name = MiraAI;
+			packageProductDependencies = (
+			);
+			productName = MiraAI;
+			productReference = C74A18262E7DD2CE00BDA4AB /* MiraAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C74A183B2E7DD2D000BDA4AB /* MiraAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C74A18542E7DD2D000BDA4AB /* Build configuration list for PBXNativeTarget "MiraAITests" */;
+			buildPhases = (
+				C74A18382E7DD2D000BDA4AB /* Sources */,
+				C74A18392E7DD2D000BDA4AB /* Frameworks */,
+				C74A183A2E7DD2D000BDA4AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C74A183E2E7DD2D000BDA4AB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C74A183F2E7DD2D000BDA4AB /* MiraAITests */,
+			);
+			name = MiraAITests;
+			packageProductDependencies = (
+			);
+			productName = MiraAITests;
+			productReference = C74A183C2E7DD2D000BDA4AB /* MiraAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C74A18452E7DD2D000BDA4AB /* MiraAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C74A18572E7DD2D000BDA4AB /* Build configuration list for PBXNativeTarget "MiraAIUITests" */;
+			buildPhases = (
+				C74A18422E7DD2D000BDA4AB /* Sources */,
+				C74A18432E7DD2D000BDA4AB /* Frameworks */,
+				C74A18442E7DD2D000BDA4AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C74A18482E7DD2D000BDA4AB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C74A18492E7DD2D000BDA4AB /* MiraAIUITests */,
+			);
+			name = MiraAIUITests;
+			packageProductDependencies = (
+			);
+			productName = MiraAIUITests;
+			productReference = C74A18462E7DD2D000BDA4AB /* MiraAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C74A181E2E7DD2CE00BDA4AB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					C74A18252E7DD2CE00BDA4AB = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					C74A183B2E7DD2D000BDA4AB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C74A18252E7DD2CE00BDA4AB;
+					};
+					C74A18452E7DD2D000BDA4AB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = C74A18252E7DD2CE00BDA4AB;
+					};
+				};
+			};
+			buildConfigurationList = C74A18212E7DD2CE00BDA4AB /* Build configuration list for PBXProject "MiraAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C74A181D2E7DD2CE00BDA4AB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C74A18272E7DD2CE00BDA4AB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C74A18252E7DD2CE00BDA4AB /* MiraAI */,
+				C74A183B2E7DD2D000BDA4AB /* MiraAITests */,
+				C74A18452E7DD2D000BDA4AB /* MiraAIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C74A18242E7DD2CE00BDA4AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C74A183A2E7DD2D000BDA4AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C74A18442E7DD2D000BDA4AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C74A18222E7DD2CE00BDA4AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C74A18382E7DD2D000BDA4AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C74A18422E7DD2D000BDA4AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C74A183E2E7DD2D000BDA4AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C74A18252E7DD2CE00BDA4AB /* MiraAI */;
+			targetProxy = C74A183D2E7DD2D000BDA4AB /* PBXContainerItemProxy */;
+		};
+		C74A18482E7DD2D000BDA4AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C74A18252E7DD2CE00BDA4AB /* MiraAI */;
+			targetProxy = C74A18472E7DD2D000BDA4AB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C74A18502E7DD2D000BDA4AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 32FW92R325;
+				INFOPLIST_FILE = "App/Info.plist\n";
+				"INFOPLIST_FILE[sdk=*]" = MiraAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mira AI";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.360Degree.MiraAIAppDev;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = com.360Degree.MiraAIAppDev.provisioningProfile;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C74A18512E7DD2D000BDA4AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 32FW92R325;
+				INFOPLIST_FILE = "App/Info.plist\nApp/Info.plist\nApp/Info.plist";
+				"INFOPLIST_FILE[sdk=*]" = MiraAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mira AI";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.360Degree.MiraAIAppDev;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = com.360Degree.MiraAIAppDev.provisioningProfile;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C74A18522E7DD2D000BDA4AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ZC829DFF6Q;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C74A18532E7DD2D000BDA4AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ZC829DFF6Q;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C74A18552E7DD2D000BDA4AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZC829DFF6Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Mira.ai.MiraAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MiraAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MiraAI";
+			};
+			name = Debug;
+		};
+		C74A18562E7DD2D000BDA4AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZC829DFF6Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Mira.ai.MiraAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MiraAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MiraAI";
+			};
+			name = Release;
+		};
+		C74A18582E7DD2D000BDA4AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZC829DFF6Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Mira.ai.MiraAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MiraAI;
+			};
+			name = Debug;
+		};
+		C74A18592E7DD2D000BDA4AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZC829DFF6Q;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Mira.ai.MiraAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MiraAI;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C74A18212E7DD2CE00BDA4AB /* Build configuration list for PBXProject "MiraAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C74A18522E7DD2D000BDA4AB /* Debug */,
+				C74A18532E7DD2D000BDA4AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C74A184F2E7DD2D000BDA4AB /* Build configuration list for PBXNativeTarget "MiraAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C74A18502E7DD2D000BDA4AB /* Debug */,
+				C74A18512E7DD2D000BDA4AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C74A18542E7DD2D000BDA4AB /* Build configuration list for PBXNativeTarget "MiraAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C74A18552E7DD2D000BDA4AB /* Debug */,
+				C74A18562E7DD2D000BDA4AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C74A18572E7DD2D000BDA4AB /* Build configuration list for PBXNativeTarget "MiraAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C74A18582E7DD2D000BDA4AB /* Debug */,
+				C74A18592E7DD2D000BDA4AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C74A181E2E7DD2CE00BDA4AB /* Project object */;
+}
